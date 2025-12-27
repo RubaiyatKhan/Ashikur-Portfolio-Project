@@ -1,0 +1,126 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #333;
+  overflow-x: hidden;
+}
+
+/* ---------- NAVBAR ---------- */
+.menu-link {
+  font-weight: 500;
+  letter-spacing: 0.8px;
+  color: #333;
+  margin-left: 20px;
+  position: relative;
+}
+
+.menu-link.active::after {
+  content: "";
+  position: absolute;
+  width: 40%;
+  height: 1.5px;
+  background: #333;
+  bottom: -8px;
+  left: 30%;
+}
+
+/* ---------- HERO ---------- */
+.hero {
+  padding: 100px 0 80px;
+}
+
+.intro {
+  font-size: 18px;
+  font-weight: 500;
+  color: #555;
+}
+
+.title {
+  font-size: 4.8rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.text {
+  max-width: 420px;
+  color: #666;
+}
+
+/* ---------- BUTTONS ---------- */
+.btn-main {
+  background-color: #FFD25A !important;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+}
+
+.btn-main i {
+  margin-left: 6px;
+}
+
+.btn-secondary {
+  border-radius: 50px;
+}
+
+/* ---------- SOCIAL ---------- */
+.social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #f2f2f2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #333;
+  transition: 0.3s;
+}
+
+.social-icon:hover {
+  background: #FFD25A;
+  color: #000;
+}
+
+/* ---------- IMAGE ---------- */
+.hero-img {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.person {
+  position: relative;
+  z-index: 2;
+  width: 80%;
+}
+
+.bg {
+  position: absolute;
+  top: 52%;
+  left: 52%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  width: 120%;
+  opacity: 0.95;
+}
+
+/* ---------- CARD BOX ---------- */
+.card-box {
+  position: absolute;
+  bottom: 15%;
+  left: 0;
+  background: #fff;
+  padding: 15px 18px;
+  border-radius: 15px;
+  z-index: 3;
+  width: 200px;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+.card-box h6 {
+  font-size: 14px;
+}
+
+.card-box p {
+  font-size: 11px;
+}
